@@ -163,3 +163,17 @@ print(resultado)
 # https://adventofcode.com/2026/day/1/input
 #
 # Você também pode compartilhar este desafio.
+
+#https://docs.python.org/pt-br/3/library/collections.html
+
+
+numerosMenosComuns = Counter(ids).most_common()
+numerosMenosComuns.reverse()
+numerosMenosComuns = numerosMenosComuns[0:3]
+resultado = 1
+print (numerosMenosComuns)
+for numero in numerosMenosComuns:
+    print(f"ID: {numero[0]}, Frequência: {numero[1]}")
+    resultado = numero[0] * resultado
+
+print(resultado)
